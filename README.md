@@ -45,7 +45,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,407 · **Forks**: 78 · **Open issues**: 118 · **Contributors**: 26
+- **Stars**: 2,406 · **Forks**: 78 · **Open issues**: 118 · **Contributors**: 26
 
 ## Totals (cumulative)
 
@@ -55,12 +55,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 0 | 1 | 1 | 0 | 0 | 1 |
-| 90d | 2026-08-30 | 0 | 1 | 1 | 2 | 0 | 1 |
-| last180d | 2026-06-01 | 2 | 3 | 1 | 3 | 0 | 20 |
-| 360d | 2025-12-03 | 2 | 11 | 1 | 10 | 0 | 50 |
-| last720d | 2024-12-08 | 4 | 22 | 1 | 32 | 2 | 117 |
+| 30d | 2026-10-30 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 0 | 1 | 1 | 0 | 0 | 1 |
+| 90d | 2026-08-31 | 0 | 1 | 1 | 2 | 0 | 1 |
+| last180d | 2026-06-02 | 2 | 3 | 1 | 3 | 0 | 20 |
+| 360d | 2025-12-04 | 2 | 11 | 1 | 10 | 0 | 50 |
+| last720d | 2024-12-09 | 4 | 22 | 1 | 32 | 2 | 117 |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for calcure lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:58:39Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:41:23Z._
