@@ -45,7 +45,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,407 · **Forks**: 78 · **Open issues**: 118 · **Contributors**: 26
+- **Stars**: 2,408 · **Forks**: 78 · **Open issues**: 118 · **Contributors**: 26
 
 ## Totals (cumulative)
 
@@ -55,12 +55,21 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 1 | 1 | 0 | 0 | 1 |
-| 90d | 2026-09-02 | 0 | 1 | 1 | 2 | 0 | 1 |
-| last180d | 2026-06-04 | 2 | 3 | 1 | 3 | 0 | 20 |
-| 360d | 2025-12-06 | 2 | 11 | 1 | 10 | 0 | 50 |
-| last720d | 2024-12-11 | 4 | 22 | 1 | 32 | 2 | 117 |
+| 30d | 2026-11-02 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-03 | 0 | 1 | 1 | 0 | 0 | 1 |
+| 90d | 2026-09-03 | 0 | 1 | 1 | 2 | 0 | 1 |
+| last180d | 2026-06-05 | 2 | 3 | 1 | 3 | 0 | 20 |
+| 360d | 2025-12-07 | 2 | 11 | 1 | 10 | 0 | 50 |
+| last720d | 2024-12-12 | 4 | 22 | 1 | 32 | 2 | 117 |
+
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/calcure). **4** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.4` | ✅ latest |
+| Nix unstable | `3.4` | ✅ latest |
 
 ## Improve this data
 
@@ -71,4 +80,4 @@ Install metadata for calcure lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:24:28Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:38:35Z._
