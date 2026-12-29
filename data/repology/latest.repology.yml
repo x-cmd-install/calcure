@@ -133,3 +133,29 @@
     - tonus1@free.fr
   categories:
     - desktop
+- repo: vaur
+  srcname: calcure
+  binname: calcure
+  visiblename: calcure
+  version: "3.4"
+  origversion: 3.4-1
+  status: newest
+  summary: Modern TUI calendar and task manager
+  maintainers:
+    - matthewq337@aur
+    - anufrievroman@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: calcure-git
+  binname: calcure-git
+  visiblename: calcure-git
+  version: r325.ba12ebe
+  origversion: r325.ba12ebe-1
+  status: rolling
+  summary: Modern TUI calendar and task manager
+  maintainers:
+    - matthewq337@aur
+    - anufrievroman@aur
+  licenses:
+    - MIT
