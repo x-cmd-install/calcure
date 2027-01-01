@@ -24,13 +24,13 @@ x install calcure
 
 ## OpenSSF Scorecard 评分
 
-总评分: **3 / 10**
+总评分: **3.4 / 10**
 
 评分最低的几项:
 
-- **Token-Permissions** (-1/10) — No tokens found
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (2/10) — Found 5/25 approved changesets -- score normalized to 2
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Token-Permissions** (-1/10) — No tokens found
 
 ## 源代码
 
@@ -49,18 +49,18 @@ x install calcure
 
 ## 累计统计
 
-- **发布数**: 28 · **已合并 PR**: 45 · **开放 PR**: 6 · **已关闭 issue**: 113 · **开放 issue**: 6 · **提交数**: 397
+- **发布数**: 28 · **已合并 PR**: 45 · **开放 PR**: 7 · **已关闭 issue**: 113 · **开放 issue**: 6 · **提交数**: 397
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 6 | 0 | 1 | 0 |
-| last60d | 2026-11-01 | 0 | 1 | 6 | 0 | 1 | 1 |
-| 90d | 2026-10-02 | 0 | 2 | 6 | 0 | 1 | 2 |
-| last180d | 2026-07-04 | 1 | 2 | 6 | 3 | 1 | 8 |
-| 360d | 2026-01-05 | 2 | 11 | 6 | 8 | 1 | 48 |
-| last720d | 2025-01-10 | 4 | 23 | 6 | 31 | 3 | 119 |
+| 30d | 2026-12-02 | 0 | 0 | 7 | 0 | 1 | 0 |
+| last60d | 2026-11-02 | 0 | 1 | 7 | 0 | 1 | 1 |
+| 90d | 2026-10-03 | 0 | 2 | 7 | 0 | 1 | 2 |
+| last180d | 2026-07-05 | 1 | 2 | 7 | 3 | 1 | 8 |
+| 360d | 2026-01-06 | 2 | 11 | 7 | 8 | 1 | 48 |
+| last720d | 2025-01-11 | 4 | 23 | 7 | 31 | 3 | 119 |
 
 ## 改进这些数据
 
@@ -71,4 +71,4 @@ calcure 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:22:26Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:55:31Z._

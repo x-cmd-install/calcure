@@ -24,13 +24,13 @@ Total: **5,675** lines of code across **34** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3 / 10**
+Overall score: **3.4 / 10**
 
 Lowest-scoring checks:
 
-- **Token-Permissions** (-1/10) — No tokens found
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (2/10) — Found 5/25 approved changesets -- score normalized to 2
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Token-Permissions** (-1/10) — No tokens found
 
 ## Source
 
@@ -49,18 +49,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 45 · **Open PRs**: 6 · **Closed issues**: 113 · **Open issues**: 6 · **Commits**: 397
+- **Releases**: 28 · **Merged PRs**: 45 · **Open PRs**: 7 · **Closed issues**: 113 · **Open issues**: 6 · **Commits**: 397
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 6 | 0 | 1 | 0 |
-| last60d | 2026-11-01 | 0 | 1 | 6 | 0 | 1 | 1 |
-| 90d | 2026-10-02 | 0 | 2 | 6 | 0 | 1 | 2 |
-| last180d | 2026-07-04 | 1 | 2 | 6 | 3 | 1 | 8 |
-| 360d | 2026-01-05 | 2 | 11 | 6 | 8 | 1 | 48 |
-| last720d | 2025-01-10 | 4 | 23 | 6 | 31 | 3 | 119 |
+| 30d | 2026-12-02 | 0 | 0 | 7 | 0 | 1 | 0 |
+| last60d | 2026-11-02 | 0 | 1 | 7 | 0 | 1 | 1 |
+| 90d | 2026-10-03 | 0 | 2 | 7 | 0 | 1 | 2 |
+| last180d | 2026-07-05 | 1 | 2 | 7 | 3 | 1 | 8 |
+| 360d | 2026-01-06 | 2 | 11 | 7 | 8 | 1 | 48 |
+| last720d | 2025-01-11 | 4 | 23 | 7 | 31 | 3 | 119 |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for calcure lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:22:25Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:55:31Z._
